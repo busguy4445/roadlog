@@ -58,8 +58,8 @@ hr{border:0;border-top:1px solid var(--line);margin:14px 0}
   <label>Work date</label><input type="date" id="workDate">
   <div class="row"><div><label>City</label><input id="city" placeholder="e.g. Nashville"></div><div><label>State / Province</label><input id="region" placeholder="e.g. Tennessee"></div></div>
   <div class="row"><div><label>Country</label><select id="country"><option>United States</option><option>Canada</option><option>Other</option></select></div><div><label>Start time</label><input type="time" id="startTime"></div></div>
-  <div class="row"><div><label>Odometer start (km)</label><input type="number" id="odometerStart" min="0" step="0.1" inputmode="decimal" placeholder="Starting km"></div><div><label>Odometer end (km)</label><input type="number" id="odometerEnd" min="0" step="0.1" inputmode="decimal" placeholder="Enter at end of day" disabled></div></div>
-  <p class="muted">Enter the starting odometer when you begin. RoadLog will ask for the ending reading when you end the workday.</p>
+  <label>Odometer start (km)</label><input type="number" id="odometerStart" min="0" step="0.1" inputmode="decimal" placeholder="Starting km">
+  <p class="muted">When you tap End workday on the Home screen, RoadLog will ask for the ending odometer reading and calculate the kilometres driven.</p>
   <label>Tour / trip name (optional)</label><input id="tour" placeholder="e.g. Spring tour">
   <label>Notes (optional)</label><textarea id="workNotes" placeholder="Anything to remember about this workday"></textarea>
   <div class="actions"><button id="saveWork">Save workday</button></div>
