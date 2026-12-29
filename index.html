@@ -45,7 +45,7 @@ hr{border:0;border-top:1px solid var(--line);margin:14px 0}
  <div class="card"><div class="itemtop"><div><h2>Workday status</h2><div id="workStatus" class="muted">No active workday</div></div><span class="pill" id="todayLabel"></span></div><div class="actions"><button id="startBtn">＋ Start workday</button><button id="endBtn" class="secondary" disabled>End workday</button></div></div>
  <div class="grid">
   <div class="stat"><span class="muted">Workdays this month</span><b id="monthDays">0</b></div>
-  <div class="stat"><span class="muted">Hours this month</span><b id="monthHours">0.0</b></div>
+  <div class="stat"><span class="muted">Kilometres this month</span><b id="monthKm">0</b></div>
   <div class="stat"><span class="muted">Expenses this month</span><b id="monthSpend">$0.00</b><small id="monthSpendNote">CAD equivalent not calculated</small></div>
   <div class="stat"><span class="muted">Locations logged</span><b id="locationsCount">0</b></div>
   <div class="stat"><span class="muted">Expense entries</span><b id="expenseCount">0</b></div>
@@ -58,6 +58,8 @@ hr{border:0;border-top:1px solid var(--line);margin:14px 0}
   <label>Work date</label><input type="date" id="workDate">
   <div class="row"><div><label>City</label><input id="city" placeholder="e.g. Nashville"></div><div><label>State / Province</label><input id="region" placeholder="e.g. Tennessee"></div></div>
   <div class="row"><div><label>Country</label><select id="country"><option>United States</option><option>Canada</option><option>Other</option></select></div><div><label>Start time</label><input type="time" id="startTime"></div></div>
+  <div class="row"><div><label>Odometer start (km)</label><input type="number" id="odometerStart" min="0" step="0.1" inputmode="decimal" placeholder="Starting km"></div><div><label>Odometer end (km)</label><input type="number" id="odometerEnd" min="0" step="0.1" inputmode="decimal" placeholder="Enter at end of day" disabled></div></div>
+  <p class="muted">Enter the starting odometer when you begin. RoadLog will ask for the ending reading when you end the workday.</p>
   <label>Tour / trip name (optional)</label><input id="tour" placeholder="e.g. Spring tour">
   <label>Notes (optional)</label><textarea id="workNotes" placeholder="Anything to remember about this workday"></textarea>
   <div class="actions"><button id="saveWork">Save workday</button></div>
