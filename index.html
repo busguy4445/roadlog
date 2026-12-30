@@ -6,15 +6,15 @@
 <meta name="theme-color" content="#111827">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="RoadLog">
+<meta name="apple-mobile-web-app-title" content="Road Track">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="apple-touch-icon" href="icon-192.png">
-<title>RoadLog – Entertainer Coach Tracker</title>
+<link rel="apple-touch-icon" href="8605C1D1-7107-436C-B4E8-92166DDEE7E2.png">
+<title>Road Track – Expense &amp; Travel Log</title>
 <style>
 :root{color-scheme:dark;--bg:#0b1220;--panel:#151f30;--panel2:#1d2a3e;--line:#2b3a50;--txt:#f4f7fb;--muted:#aab8ca;--accent:#75d6b0;--warn:#ffcc80}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:16px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;padding-bottom:calc(78px + env(safe-area-inset-bottom))}
 header{padding:calc(16px + env(safe-area-inset-top)) 18px 16px;background:#111b2b;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
-.brand{display:flex;align-items:center;gap:12px}.logo{width:42px;height:42px;border-radius:12px;background:#21364a;display:grid;place-items:center;font-size:24px}
+.brand{display:flex;align-items:center;gap:14px}.brand-logo{width:88px;height:88px;object-fit:contain;border-radius:12px;flex:0 0 auto}
 h1{font-size:23px;margin:0}header small{color:var(--muted);letter-spacing:.09em;font-size:10px}
 main{max-width:720px;margin:auto;padding:16px}.tab{display:none}.tab.active{display:block}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px;margin:0 0 14px}
@@ -39,7 +39,7 @@ hr{border:0;border-top:1px solid var(--line);margin:14px 0}
 </style>
 </head>
 <body>
-<header><div class="brand"><div class="logo">🚌</div><div><h1>RoadLog</h1><small>ENTERTAINER COACH DRIVER TRACKER</small></div></div></header>
+<header><div class="brand"><img class="brand-logo" src="8605C1D1-7107-436C-B4E8-92166DDEE7E2.png" alt="Road Track logo"><div><h1>Road Track</h1><small>EXPENSE &amp; TRAVEL LOG</small></div></div></header>
 <main>
 <section id="dashboard" class="tab active">
  <div class="card"><div class="itemtop"><div><h2>Workday status</h2><div id="workStatus" class="muted">No active workday</div></div><span class="pill" id="todayLabel"></span></div><div class="actions"><button id="startBtn">＋ Start workday</button><button id="endBtn" class="secondary" disabled>End workday</button></div></div>
