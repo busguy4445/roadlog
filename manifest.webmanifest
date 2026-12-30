@@ -1,19 +1,13 @@
 {
-  "name": "RoadLog \u2013 Entertainer Coach Driver Tracker",
-  "short_name": "RoadLog",
+  "name": "Road Track – Expense & Travel Log",
+  "short_name": "Road Track",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#0b1220",
   "theme_color": "#111827",
   "icons": [
     {
-      "src": "icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png"
-    },
-    {
-      "src": "icon-512.png",
-      "sizes": "512x512",
+      "src": "8605C1D1-7107-436C-B4E8-92166DDEE7E2.png",
       "type": "image/png"
     }
   ]
